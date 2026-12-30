@@ -382,5 +382,9 @@ flutter build apk --release --split-per-abi --dart-define-from-file=dart_defines
 
 ## ライセンス表記
 
+閲覧のための公開です。著作権は作者（澤井直輝）にあり、無断での複製・改変・再配布・利用は認めていません。詳しくは [LICENSE](LICENSE) を参照してください。
+
+過去問題の問題文・選択肢・図表は、IPA が公表した情報処理技術者試験の過去問題です（[解説の自前化について](#解説の自前化について)）。
+
 フォントに [Murecho](https://fonts.google.com/specimen/Murecho)（SIL Open Font License 1.1）を使用しています。
 ライセンス全文は `assets/fonts/Murecho/OFL.txt` を参照してください。
